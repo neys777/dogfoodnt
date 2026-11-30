@@ -219,7 +219,7 @@
    "isNew": false,
    "stock": "ok",
    "hit": false,
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Frozen-fresh_duck_gizzards.jpg/960px-Frozen-fresh_duck_gizzards.jpg"
+   "img": "img/uploads/m7-mx2ues1s.jpg"
   },
   {
    "id": "m8",
@@ -249,7 +249,7 @@
    "isNew": false,
    "stock": "ok",
    "hit": false,
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Anci%C3%B6e_crue_a_l%27agro_-_Liguria.jpg/960px-Anci%C3%B6e_crue_a_l%27agro_-_Liguria.jpg"
+   "img": "img/uploads/m8-mx2uezky.jpg"
   },
   {
    "id": "m9",
@@ -283,7 +283,7 @@
    "isNew": true,
    "stock": "ok",
    "hit": false,
-   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Hakket-oksekoed.jpg/960px-Hakket-oksekoed.jpg"
+   "img": "img/uploads/m9-mx2uf8xw.jpg"
   }
  ],
  "items": [
@@ -1131,5 +1131,5 @@
    "img": "img/liver-dried.jpg"
   }
  ],
- "updated": "2026-11-04T16:54:11.597Z"
+ "updated": "2026-11-30T05:44:27.427Z"
 }
